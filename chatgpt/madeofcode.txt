@@ -1,0 +1,1 @@
+codex-theme-v1:{"codeThemeId":"codex","theme":{"accent":"#6fd3ff","accentSource":"custom","contrast":60,"fonts":{"code":null,"ui":null,"content":null},"ink":"#f8f8f8","opaqueWindows":true,"semanticColors":{"diffAdded":"#8fff58","diffRemoved":"#ff3854","skill":"#c050c2"},"surface":"#090a1b"},"variant":"dark"}

@@ -34,6 +34,7 @@ See the [full color breakdown](#color-breakdown) for the complete palette.
   - [iTerm2](#iterm2)
   - [Windows Terminal](#windows-terminal)
 - [Tools](#tools)
+  - [ChatGPT](#chatgpt)
   - [Pi](#pi)
   - [ptop](#ptop)
 - [Web](#web)
@@ -237,6 +238,24 @@ A matching color scheme for [Windows Terminal](https://github.com/microsoft/term
 Open **Settings → Open JSON file**, add the object from `windows-terminal/madeofcode.json` to the `"schemes"` array, then set `"colorScheme": "madeofcode"` in a profile (or pick it under **Settings → Profiles → Appearance → Color scheme**).
 
 ## Tools
+
+### ChatGPT
+
+These dark themes work in the ChatGPT desktop app with **Import Dark theme**. Each file contains one line of text to paste into the app.
+
+| Theme | File | Accent |
+|---|---|---|
+| Default | [madeofcode.txt](chatgpt/madeofcode.txt) | `#6fd3ff` |
+| Protan | [madeofcode-protan.txt](chatgpt/madeofcode-protan.txt) | `#b9dcff` |
+| Tritan | [madeofcode-tritan.txt](chatgpt/madeofcode-tritan.txt) | `#00d3a0` |
+
+1. In the ChatGPT desktop app, open **Settings → Appearance**. Set **Color mode** to **Dark**.
+2. To save your current colors, hover over the icons beside the theme picker under **Visual style**. Click **Copy Dark theme** and save the text in a separate file.
+3. Open one file from the table. On GitHub, click **Copy raw file**. In a text editor, select all and copy. Include the entire line starting with `codex-theme-v1:`.
+4. Return to **Appearance → Visual style**. Hover over the first icon to the left of the copy icon and click **Import Dark theme**.
+5. Paste the line into the dialog and click **Import theme**. To switch themes or restore your saved colors, repeat steps 3–5 with the other text.
+
+If you only see **Accent → Custom**, enter the accent value from the table. This changes the accent color only. The full import sets the background, text, accent, added and removed lines, and skill colors. It uses default fonts, contrast 60, an opaque sidebar, and the built-in Codex preset for syntax highlighting.
 
 ### Pi
 
